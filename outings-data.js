@@ -18,6 +18,18 @@
 
 const OUTINGS_DATA = [
   {
+    week: 28,
+    category: "run",
+    images: [
+      "pictures/week-28-photo-1-1796222308595.jpeg",
+      "pictures/week-28-photo-2-1796222308595.jpeg",
+      "pictures/week-28-photo-3-1796222308595.jpeg",
+      "pictures/week-28-photo-4-1796222308595.jpeg",
+      "pictures/week-28-photo-5-1796222308595.jpeg",
+      "pictures/week-28-photo-6-1796222308595.jpeg"
+    ]
+  },
+  {
     week: 27,
     category: "run",
     images: [
